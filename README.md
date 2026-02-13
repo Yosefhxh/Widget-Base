@@ -1,50 +1,108 @@
-# Welcome to your Expo app 👋
+# Simple TODO App con Widgets 📱
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Una aplicación TODO desarrollada con [Expo](https://expo.dev) y React Native que incluye soporte para widgets nativos en iOS y Android.
 
-## Get started
+## ✨ Características
 
-1. Install dependencies
+- Aplicación TODO completamente funcional
+- Widgets nativos para iOS y Android
+- Interfaz moderna con Expo Router
+- Soporte multiplataforma (iOS, Android, Web)
+- Tipado con TypeScript
+
+## 🚀 Instalación de Dependencias
+
+### Requisitos previos
+- Node.js 18+ instalado
+- Bun package manager (se instala automáticamente si es necesario)
+
+### Pasos de instalación
+
+1. **Instala las dependencias del proyecto:**
 
    ```bash
    npm install
    ```
 
-2. Start the app
+   O si prefieres usar Bun:
 
    ```bash
-   npx expo start
+   bun install
    ```
 
-In the output, you'll find options to open the app in a
+2. **Genera los archivos nativos (Android e iOS):**
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+   ```bash
+   bun prewidget
+   ```
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+   Este comando crea los directorios nativos necesarios y configura los widgets.
 
-## Get a fresh project
+## 🎯 Iniciar el Programa
 
-When you're ready, run:
+Elige la plataforma donde quieres ejecutar la aplicación:
+
+### iOS
+```bash
+npm run ios
+```
+
+O con Bun:
+```bash
+bun ios
+```
+
+### Android
+```bash
+npm run android
+```
+
+O con Bun:
+```bash
+bun android
+```
+
+### Web
+```bash
+npm run web
+```
+
+O con Bun:
+```bash
+bun web
+```
+
+### Desarrollo general
+```bash
+npx expo start
+```
+
+En la salida encontrarás opciones para:
+- Abrir en un dispositivo físico
+- Abrir en el emulador de Android
+- Abrir en el simulador de iOS
+- Abrir en Expo Go
+
+## 📝 Desarrollo
+
+Modifica los archivos dentro del directorio **app** para desarrollar tu aplicación. Este proyecto utiliza [file-based routing](https://docs.expo.dev/router/introduction).
+
+## 🔄 Resetear el Proyecto
+
+Si necesitas empezar de cero en la carpeta app:
 
 ```bash
 npm run reset-project
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 📚 Recursos
 
-## Learn more
+- [Documentación de Expo](https://docs.expo.dev/)
+- [Expo Router](https://docs.expo.dev/router/introduction/)
+- [React Native](https://reactnative.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🤝 Comunidad
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- [Expo en GitHub](https://github.com/expo/expo)
+- [Comunidad Discord de Expo](https://chat.expo.dev)
